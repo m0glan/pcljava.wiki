@@ -36,7 +36,7 @@ cd deploy-scripts && py deploy_all.py
 ## After project extension
 If you extended the `pcl-java` library (_i.e._ released a new version) and you have placed the new native library files in their respective directories (_e.g._ `lib/natives/win32/x86_64/pcl-java/pcl-java.dll`), then do the following in the project's root directory (order is important):
 ```
-cd deploy-scripts.py
+cd deploy-scripts
 py deploy_pcl_java.py
 py deploy_pcl_java_natives.py
 py deploy_pcl_java_all.py
