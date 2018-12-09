@@ -36,7 +36,7 @@ point.create(); // allocate memory on the native side
 point.setZ(-5.0f); // do whatever you have to do
 point.dispose(); // free the memory on the native side
 ```
-## Implementing an interface for a native object
+## Implementing an interface for a native structure
 ### Writing the Java code
 First, create your Java interface for the native PCL object; consider the following example:
 ```
