@@ -1,3 +1,10 @@
+# Requirements
+- Java Development Kit 8
+- Maven
+- Nexus Repository Manager
+- Python 3.X
+
+# Setup
 Using `pcl-java` as a dependency in your Maven project requires that you set up a local Nexus Repository Manager for now, as instructed [here](https://github.com/vmoglan/pcl-java/wiki/Using-Nexus-Repository-Manager-for-PCL-Java#after-project-extension). Then:
 1. Add the local repository to your `pom.xml` file:
 ```
