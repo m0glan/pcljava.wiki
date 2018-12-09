@@ -142,6 +142,7 @@ void Java_com_movlad_pcl_PointCloud3d_clear(JNIEnv *env, jobject obj)
 	cloudPtr->clear();
 }
 ```
+For more information on the handle methods and the smart pointer wrapper check [Wrapping a C++ with JNI](https://thebreakfastpost.com/2012/01/23/wrapping-a-c-library-with-jni-part-1/) and [A C++ Smart Pointer wrapper for use with JNI](http://www.studiofuga.com/2017/03/10/a-c-smart-pointer-wrapper-for-use-with-jni/).
 ## Building the project
 With all the new sources creater, use CMake to generate a `Makefile` (Unix-based operating systems) or a Visual Studio project (Windows). You can now compile the project according to your platform.
 
