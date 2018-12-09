@@ -5,6 +5,7 @@ This guide seeks to provide all the necessary information necessary to compile a
 - Nexus Repository Manager
 - Point-Cloud Library and dependencies
 - CMake
+- Python 3.X
 # Setup
 ## Point-Cloud Library and dependencies
 The project is based on [version 1.8.1 of the Point-Cloud Library](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.8.1).
@@ -143,6 +144,12 @@ void Java_com_movlad_pcl_PointCloud3d_clear(JNIEnv *env, jobject obj)
 }
 ```
 For more information on the handle methods and the smart pointer wrapper check [Wrapping a C++ with JNI](https://thebreakfastpost.com/2012/01/23/wrapping-a-c-library-with-jni-part-1/) and [A C++ Smart Pointer wrapper for use with JNI](http://www.studiofuga.com/2017/03/10/a-c-smart-pointer-wrapper-for-use-with-jni/).
-## Building the project
-With all the new sources creater, use CMake to generate a `Makefile` (Unix-based operating systems) or a Visual Studio project (Windows). You can now compile the project according to your platform.
+## Building and testing the project
+With all the new sources created, use CMake to generate a `Makefile` (Unix-based operating systems) or a Visual Studio project (Windows). You can now compile the project according to your platform. Once you have your new native libraries (`.dll`, `.so`, `.dylib`), they must be placed appropriately within the `lib/natives` directory. For example, if you have compiled the source code for Windows 64bits, the `.dll` needs to be placed in `lib/natives/win32/x86_64/pcl-java`. When you are done updating the native shared libraries for all operating systems/architectures, you can push the new version artifacts to the `maven-releases` repository on your local Nexus server, as instructed [here](https://github.com/vmoglan/pcl-java/wiki/Using-Nexus-Repository-Manager-for-PCL-Java#after-project-extension).
+
+After updating the artifacts, in the project's root folder:
+```
+cd pcl-java-all
+mvn test
+```
 
