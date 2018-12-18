@@ -42,3 +42,5 @@ py deploy_pcl_java_natives.py
 py deploy_pcl_java_all.py
 ```
 You do not need to redo the deployment for the PCL natives artifact if the new version of `pcl-java` unless this new version is based on a new version of the Point-Cloud Library.
+
+**NOTE:** When asked for `pcl` and `pcl-java` versions during the script execution, these are the version of `pcl` that you are building the project upon and the current version of `pcl-java` that you are using respectively.
