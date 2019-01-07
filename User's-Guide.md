@@ -1,4 +1,4 @@
-_Written for `pcl-java` v0.5.0_
+_Written for `pcl-java` v0.5.0. For a complete overview of the setup of a project, see the example project `sphere-detection`._
 
 # Requirements
 - Java Development Kit 8
