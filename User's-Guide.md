@@ -49,7 +49,7 @@ The dependency is not quite ready to be used yet. It needs to be unpacked in the
 </build>
 ```
 
-## Setting environment variables
+## System variables configuration
 The previous step created a task which, when ran, unpacks the native files in the `target/natives` directory in the project root directory, but the operating system still does not know where to look for them. The `exec-maven-plugin` needs to be configured for each different operating system profile, so that it adds the right information to the path; it should look something like:
 ```
 <!-- exec-maven-plugin configuration within the Windows profile -->
