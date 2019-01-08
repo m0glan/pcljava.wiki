@@ -79,7 +79,7 @@ Create a `com_movlad_pcl_MyNativeObjectWrapper.cpp` file in `src/main/c/` and, a
 - `jobject` - the Java object which the C++ is linked to
 
 These are all the requirements for us to handle C++ objects using the Java code. Let's take a look at implementing the `Java_com_movlad_pcl_MyNativeObjectWrapper_alloc()` and `Java_com_movlad_pcl_MyNativeObjectWrapper_dispose()` methods. Because some PCL structures use smart pointers (which Java has no hand on directly), the use of a smart pointer wrapper is necessary (see `sptr_wrapper.h`). This means that there are two ways of allocating native structures, depending on whether or not they implement a smart pointer:
-<details><summary>Allocating structures without smart pointer</summary>
+<details><summary>allocation for structures without smart pointer</summary>
 <p>
 
 ```cpp
@@ -118,7 +118,7 @@ void Java_com_movlad_pcl_Point2d_setX
 </p>
 </details>
 
-<details><summary>Allocating structures with smart pointer</summary>
+<details><summary>allocation for structures with smart pointer</summary>
 <p>
 
 ```cpp
