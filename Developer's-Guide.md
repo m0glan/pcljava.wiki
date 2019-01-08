@@ -4,10 +4,8 @@ This guide seeks to provide all the necessary information necessary to compile a
 ## Requirements
 - Java Development Kit 8
 - Maven
-- Nexus Repository Manager
 - Point-Cloud Library and dependencies
 - CMake
-- Python 3.X
 ## Setup
 ### Point-Cloud Library and dependencies
 The project is based on [version 1.8.1 of the Point-Cloud Library](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.8.1).
@@ -167,12 +165,5 @@ void Java_com_movlad_pcl_PointCloud3d_clear(JNIEnv *env, jobject obj)
 For more information on the handle methods and the smart pointer wrapper check [Wrapping a C++ with JNI](https://thebreakfastpost.com/2012/01/23/wrapping-a-c-library-with-jni-part-1/) and [A C++ Smart Pointer wrapper for use with JNI](http://www.studiofuga.com/2017/03/10/a-c-smart-pointer-wrapper-for-use-with-jni/).
 
 ### Building and testing the project
-With all the new sources created, use CMake to generate a `Makefile` (Unix-based operating systems) or a Visual Studio project (Windows). You can now compile the project according to your platform. In order to be able to use this shared library as a dependency for your new version of `pcl-java`, you need to package it as a `.jar` and upload the `.jar` as a maven artifact to a local or remote repository. The artifact **must** have the following attributes:
-
-```xml
-<groupId>com.movlad.pcl-java</groupId>
-<artifactId>natives</artifactId>
-<version>${project.version}</version> <!-- e.g. 0.5.0 -->
-<classifier>natives-all</classifier>
-```
-Read the [Nexus OSS Guide](https://github.com/vmoglan/pcl-java/wiki/Nexus-OSS-Setup) for information on how to host your own local Maven repository and upload `pcl-java` artifacts to it. Once your project and artifacts are up-to-date, in the project's root folder run `mvn clean test`.
+With all the new sources created, use CMake to generate a `Makefile` (Unix-based operating systems) or a Visual Studio project (Windows). You can now compile the project according to your platform. In order to be able to use this shared library as a dependency for your new version of `pcl-java`, you need to package it as a `.jar` and upload the `.jar` as a maven artifact to a local or remote repository; read the [Artifacts and Native Dependencies](https://github.com/vmoglan/pcl-java/wiki/Artifacts-and-Native-Dependencies) 
+article for information on managing the artifacts required for this project.
