@@ -15,19 +15,19 @@ Once you have a repository that you can upload artifacts to, Maven needs to be c
                           https://maven.apache.org/xsd/settings-1.0.0.xsd">
    <!-- ... -->
 
-   <servers>
-      <server>
-         <id>maven-releases</id>
-         <username><!-- your username --></username>
-         <password><!-- your password --></password>
-      </server>
+    <servers>
+        <server>
+            <id>maven-releases</id>
+            <username><!-- your username --></username>
+            <password><!-- your password --></password>
+        </server>
 
-      <server>
-         <id>maven-snapshots</id>
-         <username><!-- your username --></username>
-         <password><!-- your password --></password>
-      </server>
-   </servers>
+        <server>
+            <id>maven-snapshots</id>
+            <username><!-- your username --></username>
+            <password><!-- your password --></password>
+        </server>
+    </servers>
 </settings>
 ```
 
