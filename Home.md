@@ -1,1 +1,1 @@
-Welcome to the pcl-java wiki!
+This project seeks to provide a Java interface for using the powerful native code of the Point-Cloud Library. With the base project being as big and complex as it is, the wiki section offers a introduction to forking and continuing development for this project.
