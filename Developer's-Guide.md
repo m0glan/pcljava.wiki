@@ -1,5 +1,3 @@
-# Point-Cloud Library for Java - Developer's Guide
-
 This guide seeks to provide all the necessary information necessary to compile and extend the `pcl-java` library.
 ## Requirements
 - Java Development Kit 8
