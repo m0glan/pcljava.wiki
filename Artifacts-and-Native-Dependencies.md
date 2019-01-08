@@ -1,4 +1,4 @@
-# Point-Cloud Library for Java - Artifacts and Native Dependencies
+# Artifacts and Native Dependencies
 
 ## Introduction
 The `pcl-java` project depends on native shared libraries to work. These libraries are bundled within a `.jar` file, which is ultimately uploaded as a Maven artifact to a repository (if you do not have one, set up a local one using [Nexus OSS](https://www.sonatype.com/nexus-repository-oss)). With each new version of `pcl-java`, new natives are generated and, as such, a new version of the Maven artifact containing natives needs to be published. This guide seeks to provide you with the necessary information of managing this process in case you want to fork the project. 
